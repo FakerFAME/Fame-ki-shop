@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fame ki foodshop | Artisan Coffee & Kitchen Menu</title>
+  <meta name="description"
+    content="Explore Fame ki foodshop artisan chalkboard menu featuring handcrafted espresso, blended frappuccinos, fresh bakery pastries, and savory sandwiches." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body>
+  <!-- Preloader Screen -->
+  <div class="preloader">
+    <div class="preloader-bg"></div>
+    <div class="preloader-revealer preloader-revealer-1"></div>
+    <div class="preloader-revealer preloader-revealer-2"></div>
+    <div class="preloader-revealer preloader-revealer-3"></div>
+    <div class="preloader-revealer preloader-revealer-4"></div>
+
+    <div class="items">
+      <div class="item item-1"><img src="/item1.png" alt="Food Item 1" /></div>
+      <div class="item item-2"><img src="/item2.png" alt="Food Item 2" /></div>
+      <div class="item item-3"><img src="/item3.png" alt="Food Item 3" /></div>
+      <div class="item item-4"><img src="/item4.png" alt="Food Item 4" /></div>
+    </div>
+
+    <div class="preloader-logo"><img src="/logo.png" alt="Fame Foodshop Logo" /></div>
+  </div>
+
+  <!-- Main Navigation -->
+  <nav id="main-nav">
+    <div class="nav-logo">
+      <a href="#" class="logo-link"><img src="/logo.png" alt="Fame Foodshop Logo" /></a>
+    </div>
+    <div class="nav-items">
+      <a href="#menu" class="nav-menu-btn" id="nav-menu-btn">Menu</a>
+      <a href="#locations">Locations</a>
+      <a href="#our-story">Our Story</a>
+      <a href="#reserve">Reserve</a>
+      <a href="#faq">FAQ</a>
+      <button type="button" class="nav-order-pill" id="nav-order-btn">
+        <span class="nav-btn-icon">🛍️</span> Order Tray (<span class="tray-count-badge">0</span>)
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero-section">
+    <div class="hero-header">
+      <h1>The table you will keep coming back to every week</h1>
+      <div class="hero-actions">
+        <button type="button" class="hero-cta-btn" id="hero-explore-btn">
+          <span class="cta-pulse"></span>
+          <span class="cta-text">EXPLORE FULL MENU</span>
+          <span class="cta-arrow">→</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <div class="hero-img-bg"></div>
+      <img src="/item6.png" alt="Featured Special Item" />
+      <div class="hero-floating-tag">
+        <span class="tag-label">Chef's Signature</span>
+        <span class="tag-title">Smoky Artisan Roast</span>
+      </div>
+    </div>
+
+    <div class="hero-footer">
+      <p>Locally Sourced</p>
+      <div class="hero-hours-pill">
+        <span>⏰ Open Daily 7:00 AM - 10:00 PM</span>
+      </div>
+      <p>Always Welcome</p>
+    </div>
+  </section>
+
+  <!-- Fullscreen Animated Blackboard Menu Overlay -->
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <div class="menu-chalk-texture"></div>
+    <div class="menu-ambient-glow"></div>
+
+    <!-- Menu Top Header Bar -->
+    <header class="menu-top-bar">
+      <div class="menu-brand">
+        <img src="/logo.png" alt="Fame Foodshop" class="menu-brand-logo" />
+        <div class="menu-brand-info">
+          <span class="menu-brand-sub">EST. 2026 • HANDCRAFTED DAILY</span>
+          <h2 class="menu-brand-title">FAME KI FOODSHOP</h2>
+        </div>
+      </div>
+
+      <!-- Quick Search -->
+      <div class="menu-search-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="menu-search-input" placeholder="Search coffee, pastries, frappes..."
+          aria-label="Search menu items" />
+        <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear search">✕</button>
+      </div>
+
+      <!-- Header Controls -->
+      <div class="menu-top-actions">
+        <button type="button" class="menu-tray-btn" id="menu-open-tray-btn" aria-label="View Order Tray">
+          <span class="tray-icon">🛍️</span>
+          <span class="tray-label">TRAY</span>
+          <span class="tray-badge tray-count-badge">0</span>
+        </button>
+        <button type="button" class="menu-close-btn" id="menu-close-btn" aria-label="Close Menu">
+          <span class="close-icon">✕</span>
+          <span class="close-label">CLOSE</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Category Filter Tabs -->
+    <nav class="menu-category-tabs" aria-label="Menu Categories">
+      <div class="category-tabs-track">
+        <button type="button" class="cat-tab active" data-category="all">
+          <span class="tab-icon">✨</span> All Items
+        </button>
+        <button type="button" class="cat-tab" data-category="espresso">
+          <span class="tab-icon">☕</span> Espresso & Brews
+        </button>
+        <button type="button" class="cat-tab" data-category="frappuccino">
+          <span class="tab-icon">🥤</span> Frappuccino & Refreshers
+        </button>
+        <button type="button" class="cat-tab" data-category="pastries">
+          <span class="tab-icon">🥐</span> Pastries & Bakery
+        </button>
+        <button type="button" class="cat-tab" data-category="icecream">
+          <span class="tab-icon">🍨</span> Shakes & Ice Cream
+        </button>
+        <button type="button" class="cat-tab" data-category="sandwiches">
+          <span class="tab-icon">🥪</span> Sandwiches & Salads
+        </button>
+        <button type="button" class="cat-tab" data-category="customized">
+          <span class="tab-icon">⚡</span> Customizations
+        </button>
+      </div>
+    </nav>
+
+    <!-- Scrollable Chalkboard Content Body -->
+    <main class="menu-board-container" id="menu-board-container">
+      <div class="menu-board-inner">
+
+        <!-- Column 1: Espresso, Iced Coffee & Tea, Customized Options -->
+        <section class="menu-col menu-col-1" data-cat-group="espresso customized">
+
+          <!-- Section: Espresso -->
+          <div class="menu-card" data-category="espresso">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Espresso</h3>
+                <span class="section-subtitle">Enjoy Hot or Iced</span>
+              </div>
+              <div class="size-header-labels">
+                <span class="size-col">TALL<br><small>12oz</small></span>
+                <span class="size-col">GRANDE<br><small>16oz</small></span>
+                <span class="size-col">VENTI<br><small>24oz</small></span>
+              </div>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row" data-id="esp-1" data-name="Caramel Macchiato" data-category="espresso"
+                data-img="/item1.png"
+                data-desc="Freshly steamed milk with vanilla syrup, marked with espresso and topped with caramel drizzle."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">Caramel Macchiato</span>
+                  <span class="item-fav-tag">★ Popular</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall" title="Add Tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande" title="Add Grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti" title="Add Venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-2" data-name="Americano" data-category="espresso" data-img="/item2.png"
+                data-desc="Rich espresso shots topped with hot filtered water producing a light layer of crema."
+                data-p-tall="4.50" data-p-grande="5.00" data-p-venti="5.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Americano</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.50</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.00</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.50</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-3" data-name="Caffe Mocha" data-category="espresso"
+                data-img="/item3.png"
+                data-desc="Espresso combined with bittersweet mocha sauce, steamed milk, and whipped cream."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">Caffe Mocha</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-4" data-name="White Chocolate" data-category="espresso"
+                data-img="/item4.png"
+                data-desc="Espresso, milk, and white chocolate sauce topped with sweetened whipped cream."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">White Chocolate</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-5" data-name="Teavana® Hot Tea" data-category="espresso"
+                data-img="/item5.png" data-desc="Selection of premium steeped organic whole-leaf teas."
+                data-p-tall="4.50" data-p-grande="5.00" data-p-venti="5.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Teavana® Hot Tea</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.50</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.00</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.50</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-6" data-name="Teavana® Chai Latte" data-category="espresso"
+                data-img="/item7.png"
+                data-desc="Black tea infused with cinnamon, clove, and other warming spices with steamed milk."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">Teavana® Chai Latte</span>
+                  <span class="item-fav-tag">Spice</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-7" data-name="Matcha Green Tea Latte" data-category="espresso"
+                data-img="/item8.png"
+                data-desc="Smooth and creamy matcha sweetened just right and served with steamed milk."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">Matcha Green Tea Latte</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-8" data-name="Hot Chocolate" data-category="espresso"
+                data-img="/item9.png"
+                data-desc="Steamed milk with chocolate-flavored syrups, topped with whipped cream and cocoa."
+                data-p-tall="3.75" data-p-grande="4.75" data-p-venti="5.25">
+                <div class="item-name-wrap">
+                  <span class="item-name">Hot Chocolate</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$3.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$4.75</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.25</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-9" data-name="Cappuccino" data-category="espresso"
+                data-img="/item1.png"
+                data-desc="Dark, rich espresso lying under a smoothed and stretched layer of thick foam."
+                data-p-tall="4.50" data-p-grande="5.00" data-p-venti="5.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Cappuccino</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.50</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.00</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.50</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-10" data-name="Caffe Latte" data-category="espresso"
+                data-img="/item2.png" data-desc="Rich espresso in steamed milk, lightly topped with velvety foam."
+                data-p-tall="4.50" data-p-grande="5.00" data-p-venti="5.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Caffe Latte</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.50</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.00</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.50</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="esp-11" data-name="Coffee (Reg / Decaf)" data-category="espresso"
+                data-img="/item6.png" data-desc="Brewed daily using our signature whole bean dark roast blend."
+                data-p-tall="3.75" data-p-grande="4.50" data-p-venti="5.00">
+                <div class="item-name-wrap">
+                  <span class="item-name">Coffee (Reg / Decaf)</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$3.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$4.50</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.00</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Iced Coffee & Iced Tea -->
+          <div class="menu-card" data-category="espresso">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Iced Coffee & Iced Tea</h3>
+              </div>
+              <div class="size-header-labels">
+                <span class="size-col">TALL</span>
+                <span class="size-col">GRANDE</span>
+                <span class="size-col">VENTI</span>
+              </div>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row" data-id="iced-1" data-name="Iced Coffee" data-category="espresso"
+                data-img="/item3.png"
+                data-desc="Freshly brewed iced coffee blend served chilled and sweetened over ice." data-p-tall="3.75"
+                data-p-grande="4.50" data-p-venti="5.00">
+                <div class="item-name-wrap">
+                  <span class="item-name">Iced Coffee</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$3.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$4.50</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.00</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="iced-2" data-name="Cold Brew Coffee" data-category="espresso"
+                data-img="/item6.png"
+                data-desc="Slow-steeped in cool water for 20 hours for an ultra-smooth, full-bodied taste."
+                data-p-tall="4.50" data-p-grande="5.00" data-p-venti="5.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Cold Brew Coffee</span>
+                  <span class="item-fav-tag">Signature</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.50</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.00</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.50</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="iced-3" data-name="Teavana® Shaken Iced Tea" data-category="espresso"
+                data-img="/item5.png" data-desc="Black, Green or Passion tea shaken vigorously with ice."
+                data-p-tall="4.50" data-p-grande="5.00" data-p-venti="5.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Teavana® Shaken Iced Tea</span>
+                  <span class="item-sub-note">Black, Green or Passion</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.50</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.00</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.50</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Customized Options -->
+          <div class="menu-card customize-card" data-category="customized">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Customized Options</h3>
+                <span class="section-subtitle">Craft it your way</span>
+              </div>
+            </div>
+
+            <div class="customize-options-grid">
+              <div class="custom-addon-item" data-id="addon-1" data-name="Add Flavored Syrup" data-price="0.95">
+                <span class="addon-name">Add Flavored Syrup</span>
+                <span class="addon-price">+$0.95</span>
+              </div>
+              <div class="custom-addon-item" data-id="addon-2" data-name="Add Espresso Shot" data-price="0.95">
+                <span class="addon-name">Add Espresso Shot</span>
+                <span class="addon-price">+$0.95</span>
+              </div>
+              <div class="custom-addon-item" data-id="addon-3" data-name="Add Soymilk, Almondmilk, Oat or Coconut"
+                data-price="1.50">
+                <span class="addon-name">Add Plant Milk (Soy / Almond / Oat / Coconut)</span>
+                <span class="addon-price">+$1.50</span>
+              </div>
+              <div class="custom-addon-item" data-id="addon-4" data-name="Add Lemonade Splash" data-price="0.75">
+                <span class="addon-name">Add Lemonade Splash</span>
+                <span class="addon-price">+$0.75</span>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Column 2: Centerpiece Logo, Frappuccino Blended, Refreshers -->
+        <section class="menu-col menu-col-2" data-cat-group="frappuccino">
+
+          <!-- Centerpiece Brand Emblem -->
+          <div class="menu-center-emblem">
+            <div class="emblem-circle">
+              <img src="/logo.png" alt="Fame ki foodshop" />
+            </div>
+            <span class="emblem-tagline">WE PROUDLY SERVE</span>
+            <h3 class="emblem-title">ARTISAN CREATIONS</h3>
+          </div>
+
+          <!-- Section: Frappuccino Blended Beverages -->
+          <div class="menu-card" data-category="frappuccino">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Frappuccino® Blended Beverages</h3>
+              </div>
+              <div class="size-header-labels">
+                <span class="size-col">TALL</span>
+                <span class="size-col">GRANDE</span>
+                <span class="size-col">VENTI</span>
+              </div>
+            </div>
+
+            <!-- Subheader: Coffee -->
+            <div class="subsection-divider">
+              <h4>Coffee</h4>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row" data-id="frap-1" data-name="Coffee Frappuccino" data-category="frappuccino"
+                data-img="/item1.png"
+                data-desc="Coffee meets milk and ice in a blender for a rumble-and-tumble deliciousness."
+                data-p-tall="5.00" data-p-grande="5.50" data-p-venti="6.00">
+                <div class="item-name-wrap"><span class="item-name">Coffee</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$5.00</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.50</button>
+                  <button type="button" class="price-pill" data-size="venti">$6.00</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="frap-2" data-name="Caramel Frappuccino" data-category="frappuccino"
+                data-img="/item2.png"
+                data-desc="Caramel syrup blended with coffee, milk and ice, topped with whipped cream and caramel drizzle."
+                data-p-tall="5.00" data-p-grande="5.50" data-p-venti="6.00">
+                <div class="item-name-wrap">
+                  <span class="item-name">Caramel</span>
+                  <span class="item-fav-tag">Best Seller</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$5.00</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.50</button>
+                  <button type="button" class="price-pill" data-size="venti">$6.00</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="frap-3" data-name="Mocha Frappuccino" data-category="frappuccino"
+                data-img="/item3.png"
+                data-desc="Mocha sauce, coffee, milk and ice blended together and topped with whipped cream."
+                data-p-tall="5.00" data-p-grande="5.50" data-p-venti="6.00">
+                <div class="item-name-wrap"><span class="item-name">Mocha</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$5.00</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.50</button>
+                  <button type="button" class="price-pill" data-size="venti">$6.00</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="frap-4" data-name="Java Chip Frappuccino" data-category="frappuccino"
+                data-img="/item4.png"
+                data-desc="Mocha sauce and Frappuccino chips with coffee, milk and ice, topped with whipped cream."
+                data-p-tall="5.00" data-p-grande="5.50" data-p-venti="6.00">
+                <div class="item-name-wrap">
+                  <span class="item-name">Java Chip</span>
+                  <span class="item-fav-tag">Choc</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$5.00</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.50</button>
+                  <button type="button" class="price-pill" data-size="venti">$6.00</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="frap-5" data-name="White Chocolate Mocha Frappuccino"
+                data-category="frappuccino" data-img="/item5.png"
+                data-desc="White chocolate sauce, coffee, milk and ice blended and finished with whipped cream."
+                data-p-tall="5.00" data-p-grande="5.50" data-p-venti="6.00">
+                <div class="item-name-wrap"><span class="item-name">White Chocolate Mocha</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$5.00</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.50</button>
+                  <button type="button" class="price-pill" data-size="venti">$6.00</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Subheader: Creme (coffee-free) -->
+            <div class="subsection-divider">
+              <h4>Creme (coffee-free)</h4>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row" data-id="creme-1" data-name="Vanilla Bean Creme" data-category="frappuccino"
+                data-img="/item7.png"
+                data-desc="Rich vanilla bean powder blended with milk and ice, finished with whipped cream."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap"><span class="item-name">Vanilla Bean</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="creme-2" data-name="Strawberries & Creme" data-category="frappuccino"
+                data-img="/item8.png"
+                data-desc="Strawberry puree layered with milk and ice, topped with cloud-like whipped cream."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">Strawberries & Creme</span>
+                  <span class="item-fav-tag">Fruity</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="creme-3" data-name="Double Chocolaty Chip" data-category="frappuccino"
+                data-img="/item9.png"
+                data-desc="Rich mocha-flavored sauce and chocolate chips blended with milk and ice." data-p-tall="4.75"
+                data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap"><span class="item-name">Double Chocolaty Chip</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="creme-4" data-name="Matcha Green Tea Creme" data-category="frappuccino"
+                data-img="/item1.png"
+                data-desc="Sweet matcha green tea, milk and ice blended with whipped cream topping." data-p-tall="4.75"
+                data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap"><span class="item-name">Matcha Green Tea</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Refreshers -->
+          <div class="menu-card" data-category="frappuccino">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Foodshop Refreshers®</h3>
+                <span class="section-subtitle">Real fruit juice & green coffee extract</span>
+              </div>
+              <div class="size-header-labels">
+                <span class="size-col">TALL</span>
+                <span class="size-col">GRANDE</span>
+                <span class="size-col">VENTI</span>
+              </div>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row" data-id="ref-1" data-name="Strawberry Açaí" data-category="frappuccino"
+                data-img="/item2.png"
+                data-desc="Sweet strawberry flavors accented by passion fruit and açaí notes, with real strawberries."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap"><span class="item-name">Strawberry Açaí</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="ref-2" data-name="Very Berry Hibiscus" data-category="frappuccino"
+                data-img="/item3.png" data-desc="Real whole blackberries and sweet hibiscus flavor shaken with ice."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap"><span class="item-name">Very Berry Hibiscus</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="ref-3" data-name="Mango Dragonfruit" data-category="frappuccino"
+                data-img="/item4.png"
+                data-desc="Tropical mango and dragonfruit flavors hand-shaken with ice and diced dragonfruit."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap"><span class="item-name">Mango Dragonfruit</span></div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+
+              <div class="menu-row" data-id="ref-4" data-name="Pink Drink" data-category="frappuccino"
+                data-img="/item8.png"
+                data-desc="Crisp Strawberry Açaí combined with creamy coconut milk and real strawberry scoops."
+                data-p-tall="4.75" data-p-grande="5.25" data-p-venti="5.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">Pink Drink</span>
+                  <span class="item-fav-tag">Viral</span>
+                </div>
+                <div class="item-price-cols">
+                  <button type="button" class="price-pill" data-size="tall">$4.75</button>
+                  <button type="button" class="price-pill" data-size="grande">$5.25</button>
+                  <button type="button" class="price-pill" data-size="venti">$5.75</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Column 3: Pastries, Ice Cream & Shakes, Sandwiches, Salads / Snacks -->
+        <section class="menu-col menu-col-3" data-cat-group="pastries icecream sandwiches">
+
+          <!-- Section: Pastries -->
+          <div class="menu-card" data-category="pastries">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Pastries</h3>
+                <span class="section-subtitle">Baked fresh each morning</span>
+              </div>
+            </div>
+
+            <div class="menu-item-list pastry-list">
+              <div class="menu-row single-price-row" data-id="pas-1" data-name="Bagel" data-category="pastries"
+                data-img="/item1.png" data-desc="Toasted plain, everything or cinnamon raisin bagel with cream cheese."
+                data-price="4.75">
+                <span class="item-name">Bagel</span>
+                <button type="button" class="price-pill single-price">$4.75</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-2" data-name="Bear Claw" data-category="pastries"
+                data-img="/item2.png" data-desc="Flaky pastry filled with almond paste and topped with sliced almonds."
+                data-price="4.75">
+                <span class="item-name">Bear Claw</span>
+                <button type="button" class="price-pill single-price">$4.75</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-3" data-name="Artisan Cookies"
+                data-category="pastries" data-img="/item3.png"
+                data-desc="Warm chocolate chunk, salted toffee, or oatmeal raisin cookie." data-price="4.25">
+                <span class="item-name">Cookies</span>
+                <button type="button" class="price-pill single-price">$4.25</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-4" data-name="Butter Croissant"
+                data-category="pastries" data-img="/item4.png"
+                data-desc="Traditional golden French croissant baked with European butter." data-price="3.75">
+                <span class="item-name">Croissant</span>
+                <button type="button" class="price-pill single-price">$3.75</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-5" data-name="Chocolate Croissant"
+                data-category="pastries" data-img="/item5.png"
+                data-desc="Flaky golden croissant wrapped around two batons of semi-sweet dark chocolate."
+                data-price="4.25">
+                <div class="item-name-wrap">
+                  <span class="item-name">Chocolate Croissant</span>
+                  <span class="item-fav-tag">Chef Pick</span>
+                </div>
+                <button type="button" class="price-pill single-price">$4.25</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-6" data-name="Fruit Danish" data-category="pastries"
+                data-img="/item7.png" data-desc="Sweet puff pastry topped with cream cheese and seasonal fruit compote."
+                data-price="4.00">
+                <span class="item-name">Danish</span>
+                <button type="button" class="price-pill single-price">$4.00</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-7" data-name="Fresh Muffins" data-category="pastries"
+                data-img="/item8.png" data-desc="Blueberry crumble, banana walnut, or double dark chocolate muffin."
+                data-price="5.75">
+                <span class="item-name">Muffins</span>
+                <button type="button" class="price-pill single-price">$5.75</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-8" data-name="Apple Turnover" data-category="pastries"
+                data-img="/item9.png" data-desc="Crispy puff pastry stuffed with spiced cinnamon apples."
+                data-price="4.25">
+                <span class="item-name">Turnover</span>
+                <button type="button" class="price-pill single-price">$4.25</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-9" data-name="Popover" data-category="pastries"
+                data-img="/item1.png"
+                data-desc="Light, airy hollow roll made from egg batter, served warm with butter and jam."
+                data-price="5.25">
+                <span class="item-name">Popover</span>
+                <button type="button" class="price-pill single-price">$5.25</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="pas-10" data-name="Raspberry Bar" data-category="pastries"
+                data-img="/item2.png" data-desc="Shortbread crust with a rich raspberry filling and butter oat crumble."
+                data-price="5.75">
+                <span class="item-name">Raspberry Bar</span>
+                <button type="button" class="price-pill single-price">$5.75</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Ice Cream & Shakes -->
+          <div class="menu-card" data-category="icecream">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Ice Cream & Shakes</h3>
+                <span class="section-subtitle">Churned in-house</span>
+              </div>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row single-price-row" data-id="ice-1" data-name="Single Cup or Waffle Cone"
+                data-category="icecream" data-img="/item3.png"
+                data-desc="One generous scoop of artisan gelato or ice cream in a handmade waffle cone or cup."
+                data-price="4.75">
+                <span class="item-name">Single Cup or Waffle Cone</span>
+                <button type="button" class="price-pill single-price">$4.75</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="ice-2" data-name="Double Cup or Waffle Cone"
+                data-category="icecream" data-img="/item4.png"
+                data-desc="Two scoops of your favorite flavors served in a crispy waffle cone." data-price="5.50">
+                <span class="item-name">Double Cup or Waffle Cone</span>
+                <button type="button" class="price-pill single-price">$5.50</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="ice-3" data-name="Milkshake / Rootbeer Float"
+                data-category="icecream" data-img="/item7.png"
+                data-desc="Hand-spun thick milkshake topped with whipped cream, or classic rootbeer float."
+                data-price="7.00">
+                <div class="item-name-wrap">
+                  <span class="item-name">Milkshake / Rootbeer Float</span>
+                  <span class="item-fav-tag">Creamy</span>
+                </div>
+                <button type="button" class="price-pill single-price">$7.00</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Sandwiches -->
+          <div class="menu-card" data-category="sandwiches">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Sandwiches</h3>
+                <span class="section-subtitle">All sandwiches flat $10.50</span>
+              </div>
+              <span class="flat-price-badge">$10.50</span>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row single-price-row" data-id="sand-1" data-name="Breakfast Sandwich"
+                data-category="sandwiches" data-img="/item6.png"
+                data-desc="Egg, melted cheddar, and choice of Ham, Bacon, or Savory Sausage on brioche."
+                data-price="10.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Breakfast Sandwich</span>
+                  <span class="item-sub-note">Ham / Bacon / Sausage</span>
+                </div>
+                <button type="button" class="price-pill single-price">$10.50</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="sand-2" data-name="Croissant Sandwich"
+                data-category="sandwiches" data-img="/item5.png"
+                data-desc="Fresh flaky croissant with Turkey Swiss, Ham & Cheese, or House Chicken Salad."
+                data-price="10.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Croissant Sandwich</span>
+                  <span class="item-sub-note">Turkey Swiss / Ham & Cheese / Chicken Salad</span>
+                </div>
+                <button type="button" class="price-pill single-price">$10.50</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="sand-3" data-name="Artisan Wrap"
+                data-category="sandwiches" data-img="/item1.png"
+                data-desc="Grilled tortilla wrap with Chicken Caesar or Baja Club with chipotle aioli."
+                data-price="10.50">
+                <div class="item-name-wrap">
+                  <span class="item-name">Artisan Wrap</span>
+                  <span class="item-sub-note">Chicken Caesar / Pala Club</span>
+                </div>
+                <button type="button" class="price-pill single-price">$10.50</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section: Salads / Snacks -->
+          <div class="menu-card" data-category="sandwiches">
+            <div class="section-heading">
+              <div class="section-title-wrap">
+                <h3 class="section-title">Salads / Snacks</h3>
+                <span class="section-subtitle">Quick bites & fresh greens</span>
+              </div>
+            </div>
+
+            <div class="menu-item-list">
+              <div class="menu-row single-price-row" data-id="sal-1" data-name="Chef's Salad or Chicken Caesar"
+                data-category="sandwiches" data-img="/item8.png"
+                data-desc="Crisp romaine, parmesan crisps, herb croutons and grilled chicken breast."
+                data-price="12.75">
+                <div class="item-name-wrap">
+                  <span class="item-name">Chef's Salad / Chicken Caesar</span>
+                </div>
+                <button type="button" class="price-pill single-price">$12.75</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="sal-2" data-name="Candy Bar" data-category="sandwiches"
+                data-img="/item9.png" data-desc="Assorted gourmet chocolate and candy bars." data-price="1.69">
+                <span class="item-name">Candy Bar</span>
+                <button type="button" class="price-pill single-price">$1.69</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="sal-3" data-name="Assorted Chips"
+                data-category="sandwiches" data-img="/item2.png"
+                data-desc="Kettle cooked sea salt, BBQ, or sour cream & onion potato chips." data-price="1.50">
+                <span class="item-name">Chips (Assorted)</span>
+                <button type="button" class="price-pill single-price">$1.50</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="sal-4" data-name="Salted Peanuts"
+                data-category="sandwiches" data-img="/item3.png" data-desc="Dry roasted sea salted peanuts."
+                data-price="1.75">
+                <span class="item-name">Salted Peanuts</span>
+                <button type="button" class="price-pill single-price">$1.75</button>
+              </div>
+
+              <div class="menu-row single-price-row" data-id="sal-5" data-name="Honey Cashews"
+                data-category="sandwiches" data-img="/item4.png"
+                data-desc="Oven roasted cashews glazed with pure wildflower honey." data-price="4.75">
+                <span class="item-name">Honey Cashews</span>
+                <button type="button" class="price-pill single-price">$4.75</button>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Bottom Action Bar / Summary on Menu Screen -->
+    <footer class="menu-bottom-bar">
+      <div class="bottom-bar-hint">
+        <span>💡 Click on any price or item name to customize & add to your order tray!</span>
+      </div>
+      <div class="bottom-bar-right">
+        <button type="button" class="bottom-view-tray-btn" id="bottom-view-tray-btn">
+          <span>Review Order Tray</span>
+          <strong class="tray-total-amount" id="bottom-tray-total">$0.00</strong>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Item Customizer Modal -->
+  <div class="item-modal-overlay" id="item-modal" aria-hidden="true">
+    <div class="item-modal-card">
+      <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+
+      <div class="modal-body">
+        <div class="modal-img-wrap">
+          <img id="modal-item-img" src="/item1.png" alt="Item preview" />
+        </div>
+        <div class="modal-info">
+          <span class="modal-cat-tag" id="modal-item-cat">ESPRESSO</span>
+          <h3 class="modal-item-title" id="modal-item-name">Caramel Macchiato</h3>
+          <p class="modal-item-desc" id="modal-item-desc">Freshly steamed milk with vanilla-flavored syrup, marked with
+            espresso and topped with caramel drizzle.</p>
+
+          <!-- Size Selector (if multi-size) -->
+          <div class="modal-size-section" id="modal-size-container">
+            <label class="modal-section-label">SELECT SIZE</label>
+            <div class="modal-size-pills">
+              <button type="button" class="size-btn active" data-size="tall">
+                <span class="size-name">TALL (12oz)</span>
+                <span class="size-price" id="modal-size-tall-p">$4.75</span>
+              </button>
+              <button type="button" class="size-btn" data-size="grande">
+                <span class="size-name">GRANDE (16oz)</span>
+                <span class="size-price" id="modal-size-grande-p">$5.25</span>
+              </button>
+              <button type="button" class="size-btn" data-size="venti">
+                <span class="size-name">VENTI (24oz)</span>
+                <span class="size-price" id="modal-size-venti-p">$5.75</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Addons / Customizations -->
+          <div class="modal-addons-section" id="modal-addons-container">
+            <label class="modal-section-label">OPTIONAL ADD-ONS</label>
+            <div class="addon-checkboxes">
+              <label class="addon-check-pill">
+                <input type="checkbox" value="syrup" data-name="Extra Vanilla / Caramel Syrup" data-price="0.95" />
+                <span>+ Extra Syrup (+$0.95)</span>
+              </label>
+              <label class="addon-check-pill">
+                <input type="checkbox" value="espresso" data-name="Extra Espresso Shot" data-price="0.95" />
+                <span>+ Extra Espresso Shot (+$0.95)</span>
+              </label>
+              <label class="addon-check-pill">
+                <input type="checkbox" value="oatmilk" data-name="Substitute Oat / Almond Milk" data-price="1.50" />
+                <span>+ Oat / Almond Milk (+$1.50)</span>
+              </label>
+              <label class="addon-check-pill">
+                <input type="checkbox" value="whip" data-name="Extra Whipped Cream" data-price="0.50" />
+                <span>+ Extra Whipped Cream (+$0.50)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Quantity & Add to Cart -->
+          <div class="modal-footer-row">
+            <div class="quantity-picker">
+              <button type="button" class="qty-btn" id="qty-minus" aria-label="Decrease quantity">−</button>
+              <span class="qty-value" id="qty-display">1</span>
+              <button type="button" class="qty-btn" id="qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="modal-add-btn" id="modal-add-to-cart-btn">
+              <span>ADD TO TRAY</span>
+              <span class="modal-btn-price" id="modal-final-price">$4.75</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Side Order Tray / Cart Drawer -->
+  <aside class="tray-drawer" id="tray-drawer" aria-hidden="true">
+    <div class="tray-drawer-backdrop" id="tray-backdrop"></div>
+    <div class="tray-drawer-inner">
+      <div class="tray-drawer-header">
+        <div class="tray-drawer-title">
+          <span class="tray-drawer-icon">🛍️</span>
+          <h3>YOUR ORDER TRAY</h3>
+        </div>
+        <button type="button" class="tray-close-btn" id="tray-close-btn" aria-label="Close Tray">✕</button>
+      </div>
+
+      <div class="tray-drawer-items" id="tray-items-list">
+        <!-- Empty state default -->
+        <div class="tray-empty-state" id="tray-empty-state">
+          <span class="empty-icon">☕</span>
+          <h4>Your Tray is Empty</h4>
+          <p>Explore our artisan chalkboard menu and pick your favorites!</p>
+          <button type="button" class="empty-cta-btn" id="empty-explore-btn">Browse Menu</button>
+        </div>
+      </div>
+
+      <div class="tray-drawer-footer" id="tray-drawer-footer">
+        <div class="tray-calc-row">
+          <span>Subtotal</span>
+          <strong id="tray-subtotal">$0.00</strong>
+        </div>
+        <div class="tray-calc-row">
+          <span>Estimated Tax (8.5%)</span>
+          <span id="tray-tax">$0.00</span>
+        </div>
+        <div class="tray-calc-divider"></div>
+        <div class="tray-calc-row total-row">
+          <span>Estimated Total</span>
+          <strong class="total-price" id="tray-total">$0.00</strong>
+        </div>
+        <button type="button" class="checkout-btn" id="tray-checkout-btn">
+          <span>PROCEED TO CHECKOUT</span>
+          <span class="checkout-arrow">→</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Checkout Celebration Modal -->
+  <div class="checkout-success-modal" id="checkout-modal" aria-hidden="true">
+    <div class="checkout-success-card">
+      <div class="success-icon-wrap">🎉</div>
+      <h3 class="success-title">ORDER PLACED!</h3>
+      <p class="success-msg">Thank you for dining with <strong>Fame ki foodshop</strong>! Your order is being freshly
+        handcrafted by our baristas and kitchen crew.</p>
+
+      <div class="success-receipt-summary" id="success-receipt-summary">
+        <!-- populated dynamically -->
+      </div>
+
+      <div class="success-actions">
+        <button type="button" class="success-done-btn" id="checkout-done-btn">Back to Foodshop</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/script.js"></script>
+</body>
+
+</html>
